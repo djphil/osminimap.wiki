@@ -1,7 +1,9 @@
 <h1>OpenSim Minimap v0.1</h1>
 Welcome to osminimap wiki!
 <h2>Demo</h2>
-![Shoutcast Multi Server Statistics v0.1](https://github.com/djphil/osminimap/blob/master/img/osminimap-screenshot.jpg?raw=true)
+
+![OpenSim Minimap v0.1](https://github.com/djphil/osminimap/blob/master/img/osminimap-screenshot.jpg?raw=true)
+
 <h2>Features</h2>
 * Show free regions available on your grid.<br />
 
